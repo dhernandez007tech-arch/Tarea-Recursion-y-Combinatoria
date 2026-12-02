@@ -31,6 +31,6 @@ $$C(n, r) = \frac{P(n, r)}{r!} = \frac{n!}{r! \cdot (n - r)!}$$
 4. Modifica los valores de prueba para observar cómo cambian los resultados.
 
 ## Cómo consultar el programa
-- **Google Colab:** [Ver y ejecutar el programa](https://colab.research.google.com/drive/11ZLuS-4Z9xlIY5WRF7cPPZAvfE2LrQKR#scrollTo=9d70489e).
+- **Google Colab:** [Ver y ejecutar el programa](https://colab.research.google.com/drive/11ZLuS-4Z9xlIY5WRF7cPPZAvfE2LrQKR?usp=sharing).
 - **Archivo IPYNB:** También puedes consultar y ejecutar el programa desde `Recursion_y_combinatoria_desarrollado.ipynb`, incluido en este repositorio.
 - **Archivo PY:** Para consultar únicamente el código fuente, abre el archivo `Recursion_y_combinatoria.py`.
