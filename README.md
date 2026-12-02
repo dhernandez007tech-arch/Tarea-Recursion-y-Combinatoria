@@ -17,7 +17,6 @@ Comprender cómo funciona la recursión e implementarla para calcular factoriale
 | Permutaciones completas | Sí | $$P(n) = n!$$ |
 | Permutaciones parciales | Sí | $$P(n, r) = \frac{n!}{(n - r)!}$$ |
 | Permutaciones con repetición | Sí | $$PR = \frac{n!}{a! \cdot b! \cdot c! \cdots}$$ |
-| Permutaciones circulares | Sí (relativo) | $$PC(n) = (n - 1)!$$ |
 | Combinaciones sin repetición | No | $$C(n, r) = \frac{n!}{r! \cdot (n - r)!}$$ |
 | Combinaciones con repetición | No | $$CR(n, r) = \frac{(n + r - 1)!}{r! \cdot (n - 1)!}$$ |
 
